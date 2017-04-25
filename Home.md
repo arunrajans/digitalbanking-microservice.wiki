@@ -5,15 +5,25 @@ This digital POC has been hosted on IBM Blumix. Url is http://mydigitalbanking.m
 You need the following software:
 
 Postgres 9.6 (9.3, 9.4 is ok too)
+
 Pgadmin 4 v.1.1
+
 Apache 2.4 (comes as part of xampp)
+
 eclipse helios or STS 3.8.3 or higher version
+
 JDK 1.8
+
 Git 1.9.4 or Git Extensions 2.49
+
 Tomcat 8.5 (optional to run the web application inside eclipse)
+
 Apache Maven 3.3.9
+
 Docker Toolbox
+
 Textpad or Notepad++ (Text editor)
+
 Winmerge (for code compares) Setting up your local development environment Install JDK 8. http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html
 
 
