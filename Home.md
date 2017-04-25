@@ -15,6 +15,8 @@ Apache Maven 3.3.9
 Docker Toolbox
 Textpad or Notepad++ (Text editor)
 Winmerge (for code compares) Setting up your local development environment Install JDK 8. http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html
+
+
 Install eclipse Neon (eclipse IDE for Java EE developers) Choose 32 or 64 bit based on your machine configuration. http://www.eclipse.org/downloads/packages/eclipse-ide-java-developers/neon2
 
 Install an application server (Tomcat 8.5) https://tomcat.apache.org/download-80.cgi Choose 8.5.9 It can run on port 8080. (If you have a conflict on port, you can change the port in server.xml)
